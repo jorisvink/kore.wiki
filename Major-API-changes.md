@@ -1,4 +1,4 @@
-# Major changes
+# Major API changes
 
 This page details any major changes done to Kore in chronologic order.
 
