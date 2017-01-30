@@ -1,3 +1,5 @@
 Random musings of Kore hacking.
 
-* Difference between 2.0.0 and github -current
+See the examples on how to get started.
+
+Or read the release documentation @ [here](https://jorisvink.gitbooks.io/kore-doc/content/).
