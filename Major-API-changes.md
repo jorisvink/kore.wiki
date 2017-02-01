@@ -6,7 +6,8 @@ Use this to find what has changed since your release of Kore and new releases.
 
 ### 2017-01-01
 
-* kore_preload() and kore_onload() changed names to kore_parent_configure() and kore_worker_configure().
+* kore_preload() renamed to kore_parent_configure()
+* kore_onload() renamed to kore_worker_configure()
 
 ### 2017-01-30
 
