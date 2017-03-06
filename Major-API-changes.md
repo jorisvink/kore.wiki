@@ -4,6 +4,10 @@ This page details any major API changes done to Kore in chronologic order.
 
 Use this to find what has changed since your release of Kore and new releases.
 
+### 2017-03-06
+
+* asset checksums are now SHA256 from SHA1, the names of these symbols have changed from sha1 -> sha256.
+
 ### 2017-01-01
 
 * kore_preload() renamed to kore_parent_configure()
