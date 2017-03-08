@@ -6,6 +6,7 @@ Use this to find what has changed since your release of Kore and new releases.
 
 ### 2017-03-06
 
+* kore cli tools like kore build, kore run are moved to a new binary named "kodev".
 * asset checksums are now SHA256 from SHA1, the names of these symbols have changed from sha1 -> sha256.
 
 ### 2017-01-01
