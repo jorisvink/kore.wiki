@@ -4,6 +4,14 @@ This page details any major API changes done to Kore in chronologic order.
 
 Use this to find what has changed since your release of Kore and new releases.
 
+### 2017-03-24
+
+* large pgsql changes.
+* kore_pgsql_init() introduced.
+* kore_pgsql_bind_request() introduced.
+* kore_pgsql_bind_callback() introduced.
+* kore_pgsql_query_init() renamed to kore_pgsql_setup().
+
 ### 2017-03-06
 
 * kore cli tools like kore build, kore run are moved to a new binary named "kodev".
