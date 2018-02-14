@@ -4,6 +4,11 @@ This page details any major API changes done to Kore in chronologic order.
 
 Use this to find what has changed since your release of Kore and new releases.
 
+### 2018-02-14
+
+* http_request_new() has been made private.
+* http_request_header() its out parameter has been constified.
+
 ### 2018-01-16
 
 * http_populate_get() is deprecated, use http_populate_qs().
