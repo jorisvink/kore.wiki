@@ -4,6 +4,13 @@ This page details any major API changes done to Kore in chronologic order.
 
 Use this to find what has changed since your release of Kore and new releases.
 
+### 2018-04-09
+
+* kore_parent_configure() changed.
+```
+void kore_parent_configure(int argc, char **argv)
+```
+
 ### 2018-02-14
 
 * http_request_new() has been made private.
